@@ -1,0 +1,19 @@
+{
+  "name": "siac-tickets-abiertos",
+  "type": "module",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Tickets abiertos de DIMAAO en el SIAC: buscar y filtrar (Memorándum 30196/2026)",
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview"
+  },
+  "engines": {
+    "node": ">=22.23.4"
+  },
+  "dependencies": {
+    "astro": "^7.4.13",
+    "xlsx": "https://cdn.sheetjs.com/xlsx-0.20.3/xlsx-0.20.3.tgz"
+  }
+}
